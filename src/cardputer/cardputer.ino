@@ -82,7 +82,7 @@ void loop() {
     chip8 = Chip8Init();
 
     #ifdef DEBUG
-    printn_log("Chip8 initialized";
+    println_log("Chip8 initialized");
     #endif
 
     loadROMFromSD(chip8);
