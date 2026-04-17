@@ -2,7 +2,7 @@
 
 A dual-platform CHIP-8 emulator written in C, supporting both modern desktop PCs and the M5Stack Cardputer (ESP32). This project provides a clean, well-structured implementation of the CHIP-8 virtual machine, allowing classic games and programs to run on different hardware with minimal platform-specific code.
 
-![Emulator Screenshot](https://i.imgur.com/example.png) <!-- Placeholder - Replace with an actual screenshot -->
+<img width="1582" height="862" alt="immagine" src="https://github.com/user-attachments/assets/97c7268a-6fb7-402e-a15e-6db8c0828a9b" />
 
 ## Features
 
@@ -106,6 +106,8 @@ The desktop version is built with CMake and requires `raylib`.
 ### 2. M5Stack Cardputer Version
 
 This version runs on the M5Stack Cardputer and loads ROMs from an SD card.
+<img width="400" height="259" alt="cardputer" src="https://github.com/user-attachments/assets/31c410e8-c7a5-46f9-8d98-9959d6ab311d" />
+
 
 **Hardware/Software Requirements:**
 -   M5Stack Cardputer
